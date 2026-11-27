@@ -1,0 +1,64 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+
+<BaseLayout>
+    <section
+        class="thanks-card rounded-3xl border border-palette-medium/30 bg-palette-medium/10 px-6 py-10 text-center shadow-sm dark:border-neutral-700/60 dark:bg-neutral-800/60 sm:px-10 sm:py-12"
+        aria-labelledby="thanks-title"
+    >
+        <div
+            class="mx-auto mb-5 flex items-center justify-center rounded-full border border-palette-medium/40 bg-white text-palette-dark dark:border-palette-medium/50 dark:bg-neutral-900 dark:text-palette-medium"
+            style="width: 3rem; height: 3rem; flex: 0 0 3rem"
+            aria-hidden="true"
+        >
+            <svg
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+            >
+                <path d="m5 12 4 4L19 6" />
+            </svg>
+        </div>
+
+        <p
+            class="mb-2 text-xs font-semibold uppercase tracking-[0.2em] text-palette-dark dark:text-palette-medium"
+        >
+            Message received
+        </p>
+        <h1
+            id="thanks-title"
+            class="text-2xl font-extrabold tracking-tight text-palette-dark dark:text-white sm:text-3xl"
+        >
+            Thank you!
+        </h1>
+        <p
+            class="mx-auto mt-3 max-w-md text-sm leading-relaxed text-neutral-700 dark:text-neutral-300"
+        >
+            Your message was sent successfully. I’ll be in touch as soon as I can.
+        </p>
+        <a
+            href="/"
+            class="mt-8 inline-flex items-center justify-center rounded-full bg-palette-dark px-6 py-3 text-sm font-semibold text-white transition hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-palette-dark dark:bg-palette-medium dark:text-neutral-900 dark:focus-visible:outline-palette-medium"
+        >
+            Back to home
+        </a>
+    </section>
+</BaseLayout>
+
+<style>
+    .thanks-card {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        max-width: 32rem;
+        margin-inline: auto;
+        text-align: center;
+    }
+</style>

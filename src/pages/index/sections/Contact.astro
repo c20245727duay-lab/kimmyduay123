@@ -3,7 +3,7 @@
         Let's build together!
     </h2>
 
-    <form action="#" class="flex flex-col gap-4">
+    <form action="/api/contact" method="POST">
         <div>
             <label for="name" class="block text-xs font-semibold mb-1 text-neutral-700 dark:text-neutral-300">
                 Name
@@ -30,6 +30,26 @@
 
         <button type="submit" class="bg-palette-dark text-white dark:bg-palette-medium dark:text-neutral-900 font-medium py-2.5 rounded-full text-sm hover:opacity-90 mt-2 cursor-pointer">
             Send Message
+            <div class="honeypot" aria-hidden="true">
+        <label for="website">Leave this field empty</label>
+        <input
+            id="website"
+            name="website"
+            type="text"
+            tabindex="-1"
+            autocomplete="off"/>
+            </div>
         </button>
     </form>
 </section>
+
+<style>
+    .honeypot {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+</style>
